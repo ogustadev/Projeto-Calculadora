@@ -3,33 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-   <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
     <title>Calculadora</title>
   </head>
   <body>
     <h1>Gustavo Fernandes</h1>
     <div class="calculator">
-      <input type="text" disabled id="display"/>
+      <input type="text" disabled id="display" />
       <div class="box-buttons">
-        <button>C</button>
-        <button>&lt;</button>
-        <button>/</button>
-        <button>*</button>
-        <button>7</button>
-        <button>8</button>
-        <button>9</button>
-        <button>-</button>
-        <button>4</button>
-        <button>5</button>
-        <button>6</button>
-        <button>+</button>
-        <button>1</button>
-        <button>2</button>
-        <button>3</button>
-        <button class="btn-result">=</button>
-        <button class="btn-zero">0</button>
-        <button>.</button>
+        <button onclick="clean()">AC</button>
+        <button onclick="back()">C</button>
+        <button onclick="InsertToDisplay('/')">/</button>
+        <button onclick="InsertToDisplay('*')">*</button>
+        <button onclick="InsertToDisplay('7')">7</button>
+        <button onclick="InsertToDisplay('8')">8</button>
+        <button onclick="InsertToDisplay('9')">9</button>
+        <button onclick="InsertToDisplay('-')">-</button>
+        <button onclick="InsertToDisplay('4')">4</button>
+        <button onclick="InsertToDisplay('5')">5</button>
+        <button onclick="InsertToDisplay('6')">6</button>
+        <button onclick="InsertToDisplay('+')">+</button>
+        <button onclick="InsertToDisplay('1')">1</button>
+        <button onclick="InsertToDisplay('2')">2</button>
+        <button onclick="InsertToDisplay('3')">3</button>
+        <button class="btn-result" onclick="result()">=</button>
+        <button class="btn-zero" onclick="InsertToDisplay('0')">0</button>
+        <button onclick="InsertToDisplay('.')">.</button>
       </div>
     </div>
+    <script src="script.js"></script>
   </body>
 </html>
